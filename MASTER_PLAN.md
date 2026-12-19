@@ -81,7 +81,7 @@ HookCraft compiles to a single native Go binary without runtime dependencies. It
 ## 4. Repository Structure
 
 ```
-B:\workgit\hookcraft\
+hookcraft/
 ├── cmd\
 │   └── hookcraft\
 │       └── main.go                 # CLI entrypoint (run, install, uninstall, scan, init, serve)
