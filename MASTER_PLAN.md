@@ -150,7 +150,7 @@ hookcraft/
 
 ### Phase 1: Git Plumbing and Environment Detection
 - [x] Create public GitHub repository with 14 topic tags and description.
-- [x] Register HookCraft in developer portfolio (mtlg-site & mtlglabs-space Phase 1).
+- [x] Register HookCraft in developer portfolio.
 - [x] Initialize Go module `github.com/alexandrmotologa/hookcraft`.
 - [x] Implement `internal/git/repo.go` for git discovery and command execution.
 - [x] Implement `internal/git/staged.go` for nul-terminated staged file extraction and hunk parsing.
